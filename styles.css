@@ -1,0 +1,42 @@
+ <style>
+      .main div{
+        display: flex;
+        
+        flex-direction: row;
+        
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        align-content: center;
+        
+        
+    
+        
+      } 
+      @media (max-width: 768px)
+
+    .second{
+    
+         background-color: grey;
+      }
+     .name{
+      font-size: 40px;
+      color: brown; 
+     }
+
+     .container{
+     
+      background-color: rgb(196, 129, 53);
+      
+    
+     }
+
+     .image{
+      border: solid;
+      height: 100px;
+      width: 100px;
+      margin: 5px;
+     }
+
+</style>
+      
+    
+    
